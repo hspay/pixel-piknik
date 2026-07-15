@@ -43,7 +43,15 @@ body{
   text-decoration:none;text-transform:uppercase}
 .menu a:hover{color:var(--blue)}
 .datepill{font-family:'Rubik';font-weight:700;font-size:13px;letter-spacing:1px;color:var(--cream);
-  background:var(--navy);padding:8px 18px;border-radius:30px}
+  background:var(--navy);padding:8px 18px;border-radius:30px;position:relative}
+.newsticker{position:absolute;top:-30px;right:-30px;width:62px;height:62px;z-index:5}
+.newsticker .burst{position:absolute;inset:0;background:#ec1c2b;
+  clip-path:polygon(50.0% 0.0%, 59.6% 14.3%, 75.0% 6.7%, 76.2% 23.8%, 93.3% 25.0%, 85.7% 40.4%, 100.0% 50.0%, 85.7% 59.6%, 93.3% 75.0%, 76.2% 76.2%, 75.0% 93.3%, 59.6% 85.7%, 50.0% 100.0%, 40.4% 85.7%, 25.0% 93.3%, 23.8% 76.2%, 6.7% 75.0%, 14.3% 59.6%, 0.0% 50.0%, 14.3% 40.4%, 6.7% 25.0%, 23.8% 23.8%, 25.0% 6.7%, 40.4% 14.3%);
+  filter:drop-shadow(2px 2px 0 rgba(11,22,80,.55));animation:newspin 5s linear infinite}
+@keyframes newspin{to{transform:rotate(360deg)}}
+.newsticker b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;
+  font-family:'Unbounded';font-weight:800;font-size:15px;letter-spacing:.5px;transform:rotate(-10deg);
+  text-shadow:1px 1px 0 rgba(11,22,80,.5)}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding-top:22px;position:relative}
@@ -150,14 +158,14 @@ h1 .six{color:var(--blue)}
         <a href="#food">Что взять</a>
         <a href="#rsvp">Буду</a>
       </nav>
-      <div class="datepill">СБ · 4 ИЮЛЯ</div>
+      <div class="datepill">СБ · 18 ИЮЛЯ<span class="newsticker"><span class="burst"></span><b>NEW</b></span></div>
     </div>
 
     <div class="hero" id="hero">
       <div class="heroL">
         <div class="gridbg"></div>
         <h1>Пикселю<br><span class="six">6</span> лет</h1>
-        <p class="lead">Собираю <b>50 человек</b> на большой пикник в честь именинника. Парк у метро <b>1905 года</b>, <b>Сб 4 июля</b>, сбор с <b>13:00</b>.</p>
+        <p class="lead">Собираю <b>50 человек</b> на большой пикник в честь именинника. Парк у метро <b>1905 года</b>, <b>Сб 18 июля</b>, сбор с <b>13:00</b>.</p>
 
         <form class="rsvp" id="rsvpForm">
           <label>Придёшь? Напиши имя плиз 👇</label>
@@ -196,7 +204,7 @@ h1 .six{color:var(--blue)}
 
     <div class="details">
       <div class="det"><div class="k">Где</div><div class="v">Парк у метро<br>1905 года</div></div>
-      <div class="det"><div class="k">Когда</div><div class="v">Суббота, 4 июля<small>сбор с 13:00</small></div></div>
+      <div class="det"><div class="k">Когда</div><div class="v">Суббота, 18 июля<small>сбор с 13:00</small></div></div>
       <div class="det"><div class="k">Кто</div><div class="v">Хочу 50 человек<small>+ именинник Пиксель</small></div></div>
     </div>
 
@@ -251,7 +259,7 @@ h1 .six{color:var(--blue)}
   </div>
 
   <div class="footer">
-    <span class="badge">PIXEL · 6 ЛЕТ · 04.07</span>
+    <span class="badge">PIXEL · 6 ЛЕТ · 18.07</span>
   </div>
 
 </div>
